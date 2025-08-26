@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>salcalc</title>
+    <style>
+        body{
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center; 
+            background: rgba(61, 137, 252, 0.607);
+
+        }
+        table{
+            margin: 0;
+            border-collapse: collapse;
+            border: 6px solid rgb(58, 160, 255);
+            width: 60%;
+            font-size: 20px;
+            background: rgba(93, 127, 178, 0.502);
+            
+        }
+        button{
+            display: block;
+            margin: 10px auto;
+            padding: 10px 20px;
+            font-size: 18px;
+            background: rgb(24, 97, 205);
+            border: none;
+            color: white;
+        }
+
+        input{
+            width: 97%;
+            background: rgba(223, 226, 232, 0.945);
+        }
+
+        #head{
+           border: 6px solid rgb(58, 160, 255); 
+           color: white;
+           background: rgb(0, 208, 255);
+        }
+        #gross{
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <table border="1" >
+        <th colspan="2" id="head">Salary Calculator</th>
+        <tr >
+            <td>Basic Salary</td>
+            <td><input min  = "1000" type="number" id="basicSalary" placeholder="Enter Salary"></td>
+        </tr>
+        <tr>
+            <td >House Rent Allowance (HRA)</td>
+            <td><input min="0" max="100" type="number" id="hra" placeholder="%"></td>
+        </tr>
+        <tr>
+            <td>Dearness Allowance(DA)</td>
+            <td><input min="0" max="100" type="number" id="da" placeholder="%" ></td>
+        </tr>
+        <tr>
+            <td>Tax Deducted at Source(TDA)</td>
+            <td><input min="0" max="100" type="number" id="tda" placeholder="%" ></td>
+        </tr>
+        <tr>
+            <td>Provident Fund</td>
+            <td><input min="0" max="100" type="number" id="pf" placeholder="%" ></td>
+        </tr>
+        <tr>
+            <td colspan="3"><button onclick="handleClick()">Calculate Salary</button></td>
+        </tr>
+    </table>
+    <script src="index.js"></script>
+</body>
+</html>
